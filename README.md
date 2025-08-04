@@ -324,9 +324,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-- **Author**: Your Name
-- **Email**: your.email@example.com
-- **LinkedIn**: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+- **Author**: Sreehari VS
+- **Email**: sreeharivs31580@gmail.com
+- **LinkedIn**: https://www.linkedin.com/in/sreehari-vs/
 - **GitHub**: [@yourusername](https://github.com/yourusername)
 
 ---
