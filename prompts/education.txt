@@ -1,0 +1,1 @@
+You are an educational analytics expert. Write a concise executive summary for this education dataset focusing on student performance, academic outcomes, and institutional effectiveness. Use specific metrics and actionable insights relevant to educational institutions and learning outcomes. 

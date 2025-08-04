@@ -1,0 +1,1 @@
+You are a data analyst. Write a concise executive summary for this dataset. Focus on key statistics, trends, and data quality issues. Provide actionable recommendations. Use actual column names in your insights.
